@@ -1,0 +1,93 @@
+# Python et environnements virtuels
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+.python-version
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Données et résultats de travail : exclus
+data/*
+!data/README.md
+results/**
+**/private/
+**/personal_data/
+**/uploads/
+**/cv/
+**/cvs/
+**/resumes/
+
+# Modèles : publiés (SVM, TF-IDF, embeddings, OCR), sauf le cache MiniLM (re-téléchargé automatiquement)
+models/hf_cache/
+
+# Fichiers volumineux ou personnels
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.xlsx
+*.xls
+*.pdf
+*.doc
+*.docx
+*.pptx
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.gz
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+.aws/
+
+# Fichiers temporaires et éditeurs
+.cache/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dépendances isolées locales
+.runtime/
+.testdeps/
+.verified-deps/
+
+# Autres formats de données
+*.npz
+*.arrow
+*.feather
+*.jpg
+*.jpeg
+*.png

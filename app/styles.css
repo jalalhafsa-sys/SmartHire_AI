@@ -1,0 +1,47 @@
+:root {--indigo:#6753D9;--lavender:#A593ED;--ink:#25304A;--muted:#66728A}
+.stApp {background:#F6F7FC;color:var(--ink);font-family:Inter,'Segoe UI',sans-serif}
+.block-container {max-width:1440px;padding-top:2.4rem;padding-bottom:3rem}
+h1,h2,h3 {letter-spacing:-.035em;color:var(--ink)}
+h1 {font-size:2.3rem!important;font-weight:750!important}
+[data-testid="stSidebar"] {background:#11172E;border-right:0}
+[data-testid="stSidebar"] * {color:#E8E7F6}
+[data-testid="stSidebar"] .stRadio label {padding:.55rem .8rem;border-radius:10px;margin-bottom:.25rem}
+[data-testid="stSidebar"] .stRadio label:has(input:checked) {background:#6753D9}
+[data-testid="stSidebar"] button {background:#202945;border-color:#37405F;color:white}
+[data-testid="stSidebar"] .stCaption {color:#B9C0D6}
+[data-testid="stMetric"], [data-testid="stVerticalBlockBorderWrapper"]>div {background:white;border:1px solid #E8EAF3;border-radius:16px;box-shadow:0 4px 20px #25304A05}
+[data-testid="stMetric"] {padding:20px;min-height:116px}
+[data-testid="stMetricValue"] {color:#6753D9;font-size:1.8rem;font-weight:700}
+[data-testid="stCaptionContainer"] {color:#66728A}
+.stButton button,.stFormSubmitButton button {border-radius:10px;font-weight:600;min-height:2.7rem;transition:box-shadow .15s,transform .15s}
+.stButton button:hover,.stFormSubmitButton button:hover {border-color:#6753D9;box-shadow:0 4px 12px #6753D922;transform:translateY(-1px)}
+[data-testid="stFileUploaderDropzone"] {background:#F8F7FF;border:1.5px dashed #A593ED;border-radius:14px;padding:2rem}
+[data-testid="stTabs"] [aria-selected="true"] {color:#6753D9}
+.brand {font-size:1.55rem;font-weight:750;letter-spacing:-.04em;padding:1rem 0 .2rem}
+.brand span {color:#A593ED!important}
+.eyebrow {color:#6753D9;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:1rem 0 .6rem}
+.hero {background:linear-gradient(115deg,#EEEAFD,#F6F7FC);border:1px solid #E2DDF7;padding:2rem;border-radius:20px;margin:1.4rem 0}
+.hero h2 {margin:0;font-size:1.7rem}
+.hero p {color:#66728A;max-width:650px;margin-bottom:0}
+.workflow {display:flex;flex-wrap:wrap;gap:10px;margin:1.2rem 0 2rem}
+.step {flex:1;min-width:130px;background:white;border:1px solid #E5E6F1;border-radius:12px;padding:18px;color:#25304A}
+.step span {display:block;color:#6753D9;font-weight:750;font-size:.75rem;margin-bottom:7px}
+.category {background:linear-gradient(115deg,#6753D9,#8A74DF);color:white;border-radius:18px;padding:2rem;margin:1rem 0}
+.category h2,.category p {color:white;margin:0}
+.category p {opacity:.85;font-size:.85rem;margin-bottom:.5rem}
+.empty {text-align:center;border:1px dashed #D4CDED;border-radius:18px;background:white;padding:3rem;margin:1.5rem 0;color:#66728A}
+@media(max-width:700px){.block-container{padding:1.2rem}h1{font-size:1.8rem!important}.hero{padding:1.2rem}.workflow{gap:6px}.step{min-width:100px;padding:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+[data-testid="stSidebar"] .stRadio label {width:100%}
+[data-testid="stCaptionContainer"] p {color:#66728A!important}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {color:#B9C0D6!important}
+[data-testid="stAppDeployButton"] {display:none}
+[class*="st-key-job_"],[class*="st-key-method_"] {background:#FFFFFF;border-radius:16px;border-color:#E8EAF3!important;box-shadow:0 4px 20px #25304A05}
+@media(max-width:700px){.block-container{padding-top:4.25rem}}
+
+[class*="st-key-recruiter_Profil"] {background:#FFFFFF;border-radius:16px;border-color:#E8EAF3!important;box-shadow:0 4px 20px #25304A05}
+[data-testid="stFileUploaderDropzoneInstructions"]>div>span {font-size:0}
+[data-testid="stFileUploaderDropzoneInstructions"]>div>span:first-child::after {content:"Déposez votre fichier ici";font-size:.9rem}
+[data-testid="stFileUploaderDropzoneInstructions"]>div>span:nth-child(2)::after {content:"10 Mo maximum · PDF, JPG, JPEG, PNG";font-size:.8rem}
+[data-testid="stFileUploaderDropzone"] button {font-size:0}
+[data-testid="stFileUploaderDropzone"] button::after {content:"Parcourir les fichiers";font-size:.875rem}
